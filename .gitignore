@@ -1,0 +1,16 @@
+# Karanteenikansio tuntemattomille skill-paketeille
+untrusted/
+
+# Aiemmin puretun .skill-paketin temp-kansiot
+_extracted/
+
+# Käyttäjäkohtainen reititystaulu (vihrea-viestinta-paketista)
+.agents/
+
+# IDE-asetukset
+.vscode/
+.idea/
+
+# Ehdokkaan oma täytetty versio — ei tule koskaan committoitua public-repoon.
+# Suositus: forking, täyttäminen ja säilyttäminen private-repossa tai paikallisesti.
+my-kampanja/

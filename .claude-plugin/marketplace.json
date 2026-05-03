@@ -1,0 +1,10 @@
+{
+  "name": "kampanjapaallikko-skilli",
+  "owner": "uuteen-alyyn",
+  "version": "0.1.0",
+  "description": "Sähköinen kampanjapäällikkö-skilli Vihreät-puolueen vaaliehdokkaille — pitää ehdokkaan kampanjadatan tallessa ja Claude saavutettavissa Airtablen ja Notionin kautta.",
+  "skills": [
+    "kampanjapaallikko"
+  ],
+  "strict": false
+}
